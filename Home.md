@@ -5,7 +5,7 @@ Welcome to the julkalender wiki!
 Vår målgrupp utifrån detta är matglada lärare och studenter.
 2.Skisser
 3.Moodboard
-
+![moodboard](julkalender/julbilder/moodboard.png)
 4.Färgschema
 
 5.Gruppkontrakt
