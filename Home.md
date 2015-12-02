@@ -1,10 +1,11 @@
 Welcome to the julkalender wiki!
 
 1.Vision inklusive målgrupp
--matglada studenter
+- Vår vision är att skapa en julkalender som tipsar om olika recept för var dag som går. 
+Vår målgrupp utifrån detta är matglada lärare och studenter.
 2.Skisser
 3.Moodboard
--bild
+
 4.Färgschema
 -bild
 5.Gruppkontrakt
