@@ -10,4 +10,4 @@ Vår målgrupp utifrån detta är matglada lärare och studenter.
 
 4.[Färgschema](https://github.com/aminamuftic/julkalender/wiki/F%C3%A4rgschema)
 
-5.Gruppkontrakt
+5.[Gruppkontrakt](https://github.com/aminamuftic/julkalender/wiki/Gruppkontrakt)
