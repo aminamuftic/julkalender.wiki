@@ -5,7 +5,7 @@ Welcome to the julkalender wiki!
 Vår målgrupp utifrån detta är matglada lärare och studenter.
 2.Skisser
 3.Moodboard
-![julbilder](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/julbilder.png)
+![julbilder](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/moodie.jpg)
 4.Färgschema
 ![julbilder](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/Desktop.jpg)
 5.Gruppkontrakt
