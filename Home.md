@@ -32,4 +32,3 @@ Konfliktlösning
 
 Förhållande till handledare och samarbetspartners
 -att alla gör sitt bästa
-
