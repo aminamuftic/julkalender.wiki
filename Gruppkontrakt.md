@@ -4,9 +4,9 @@
 -Alla i gruppen har ungefär samma ambitionsnivå. 
 
 **Arbetstider**  
--Tisdag
--Onsdag
--Torsdag 
+-Tisdag  
+-Onsdag  
+-Torsdag   
 
 **Mötenas frekvens form och funktion**  
 -Vi träffas kl 9 varje dag i entrén.  
