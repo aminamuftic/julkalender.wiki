@@ -1,4 +1,4 @@
-5. Gruppkontraktet
+**Gruppkontraktet**
 
 **Ambitionsnivå**  
 -Alla i gruppen har ungefär samma ambitionsnivå. 
