@@ -7,8 +7,7 @@ Vår målgrupp utifrån detta är matglada lärare och studenter.
 3.Moodboard
 ![[(julbilder/moodboard.png)]]
 4.Färgschema
--bild
-[(/Users/aminamuftic/Documents/julkalender/julbilder/moodboard.png)]
+[[/Users/aminamuftic/Documents/julkalender/julbilder/moodboard.png]]
 5.Gruppkontrakt
 Ambitionsnivå
 -Alla har ungefär samma ambitionsnivå. 
