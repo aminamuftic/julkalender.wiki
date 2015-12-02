@@ -6,8 +6,8 @@ Vår målgrupp utifrån detta är matglada lärare och studenter.
 
 2.Skisser  
 
-3.[https://github.com/aminamuftic/julkalender/wiki/Gruppkontrakt](gruppkontrakt)
+3.[https://github.com/aminamuftic/julkalender/wiki/Gruppkontrakt](Mood)
 
-4.[Färgschema](https://github.com/aminamuftic/julkalender/wiki/F%C3%A4rgschema)
+4.[https://github.com/aminamuftic/julkalender/wiki/F%C3%A4rgschema](Färgschema)
 
 5.Gruppkontrakt
