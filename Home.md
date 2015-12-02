@@ -1,13 +1,17 @@
 Welcome to the julkalender wiki!
 
 1.Vision inklusive målgrupp
-- Vår vision är att skapa en julkalender som tipsar om olika recept för var dag som går. 
-Vår målgrupp utifrån detta är matglada lärare och studenter.
-2.Skisser
+- Vår vision är att skapa en julkalender som tipsar om olika recept för var dag som går.   
+Vår målgrupp utifrån detta är matglada lärare och studenter.  
+
+2.Skisser  
+
 3.Moodboard
-![julbilder](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/moodie.jpg)
+![julbilder](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/moodie.jpg)  
+
 4.Färgschema
-![julbilder](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/Desktop.jpg)
+![julbilder](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/Desktop.jpg)  
+
 5.Gruppkontrakt
 Ambitionsnivå
 -Alla har ungefär samma ambitionsnivå. 
