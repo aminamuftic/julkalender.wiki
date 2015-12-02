@@ -11,26 +11,3 @@ Vår målgrupp utifrån detta är matglada lärare och studenter.
 4.Färgschema
 
 5.Gruppkontrakt
-Ambitionsnivå
--Alla har ungefär samma ambitionsnivå. 
-
-Arbetstider
--tisdag
--onsdag
--torsdag 
-
-Mötenas frekvens form och funktion
--kl 9 varje dag i entrén 
--vi jobbar alla tillsammans med allting
-
-Strategier vid frånvaro
--är man sen skriver man i Facebookgruppen eller får andra förhinder
-
-Arbetsfördelning
--alla arbetar tillsammans 
-
-Konfliktlösning
--man pratar sig igenom problemen 
-
-Förhållande till handledare och samarbetspartners
--att alla gör sitt bästa
