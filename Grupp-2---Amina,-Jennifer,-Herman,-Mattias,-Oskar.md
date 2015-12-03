@@ -10,11 +10,12 @@ Vår målgrupp utifrån detta är matglada lärare och studenter.
 
 4.[Färgschema](https://github.com/aminamuftic/julkalender/wiki/F%C3%A4rgschema)
 
-5.[Gruppkontrakt](https://github.com/aminamuftic/julkalender/wiki/Gruppkontrakt)
+5.[Gruppkontrakt](https://github.com/aminamuftic/julkalender/wiki/Gruppkontrakt)  
 
 
 
-Frågor till David Sjunnesson/IDEO:
+
+**Frågor till David Sjunnesson/IDEO:**
 
 1. Hur kommer det sig att du började arbeta i USA på ett så stort företag?
 2. Vad gör du i ditt företag som du inte lärde dig i skolan?
