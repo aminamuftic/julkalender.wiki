@@ -1,2 +1,2 @@
 3.Moodboard
-![julbilder](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/moodie.jpg)  
+![Moodie](https://raw.githubusercontent.com/aminamuftic/julkalender/master/julbilder/moodie.png)  
